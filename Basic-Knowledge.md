@@ -6,12 +6,12 @@ type Demo struct {
 }
 
 func InitWay() {
-	way1 := Demo{name: "construct"}
-	way2 := new(Demo)
+	way1 := Demo{name: "construct"} //指向类型值
+	way2 := new(Demo) //指向Demo指针
 	way2.name = "new way"
-	way3 := &Demo{}
+	way3 := &Demo{} //指向Demo指针
 	way3.name = "refer to"
-	way4 := &Demo{name: "refer to init"}
+	way4 := &Demo{name: "refer to init"} //指向Demo指针
 	fmt.Printf(" way1=%v;\n way2=%v;\n way3=%v;\n way4=%v;\n", way1, way2, way3, way4)
 }
 输出：
