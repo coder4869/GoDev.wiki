@@ -19,4 +19,6 @@ func InitWay() {
  way2=&{new way};
  way3=&{refer to};
  way4=&{refer to init};
+解析：
+new(Type)
 ```
