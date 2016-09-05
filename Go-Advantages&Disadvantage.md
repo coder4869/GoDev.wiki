@@ -1,3 +1,4 @@
+```
 1.1 不允许左花括号另起一行
 1.2 编译器莫名其妙地给行尾加上分号
 1.3 极度强调编译速度，不惜放弃本应提供的功能
@@ -56,5 +57,6 @@ go和nodejs都是很差的语言.node那异步回调也能被大吹特吹,异步
 
 
 参考：
-http://studygolang.com/articles/2383
-http://blog.csdn.net/liigo/article/details/23699459
+    http://studygolang.com/articles/2383
+    http://blog.csdn.net/liigo/article/details/23699459
+```
