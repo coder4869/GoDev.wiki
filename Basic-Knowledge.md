@@ -1,4 +1,4 @@
-[Home Page] (https://github.com/coder4869/GoDev/wiki)
+
 ### 1.new 和 &Type{} 创建对象的区别
 ```
 type Demo struct {
