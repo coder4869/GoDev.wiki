@@ -37,3 +37,18 @@ func InitWay() {
 可用*操作符显示解引用。
 显示示例：(*structInstance).var1 = value1; 通常调用 structInstance.var1 = value1;
 ```
+
+### 3.常识
+```
+1.引用没有特殊用法，像值一样；指针可以指向引用，只对切片有用。
+2.若用变量保存一个函数，变量得到的实际是函数的引用。
+```
+
+### 4.数组
+```
+1.数组创建后长度固定且不可修改。创建(默认初始化为对应0值)方式：
+    [length]Type
+    [N]Type{value1, ..., valueN}
+    [...]Type{value1, ..., valueN}  //自动计算长度
+```
+
