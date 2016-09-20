@@ -34,5 +34,6 @@ func InitWay() {
 如通道、函数、方法、映射和切片是用的引用；切片的传递和普通字符串成本差不多；
 
 注：go语言没有(C/C++中的)->解引用操作符。.（点）操作符(能自动解引用)适用于大多数场景。若不满足时，
-可用*操作符显示解引用。显示示例：(*structInstance).var1 = value1; 通常调用 structInstance.var1 = value1;
+可用*操作符显示解引用。
+显示示例：(*structInstance).var1 = value1; 通常调用 structInstance.var1 = value1;
 ```
