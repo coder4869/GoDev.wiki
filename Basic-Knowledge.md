@@ -53,7 +53,7 @@ func InitWay() {
     [...]Type{value1, ..., valueN}  //自动计算长度
 2.go标准库中公开函数使用的都是切片，而非数组。切片操作：
 创建：  make([]Type, length, capablity);    make([]Type, length); 
-       []Type{value1, ..., valueN};        []Type{};
+       []Type{value1, ..., valueN};        []Type{}≡make([]Type, 0);
 获取元素： s[n] - 第n项元素;                  s[n:m] - 第n项到第m-1项元素;  
           s[n:] - 第n项到第len(s)-1项元素;    s[:m] - 第0项到第m-1项元素;
           s[:] - 第0项到第len(s)-1项元素;     s[:cap(s)] - 增加切片长度到其容量
