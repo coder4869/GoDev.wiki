@@ -65,6 +65,8 @@ func InitWay() {
 4.用copy(s1,s2)复制切片(返回切片位置)：
     将s2复制到s1，如果s1长度不够，多余的项将被忽略。s1与s2必须同类型(例外情况：
     s1为[]byte，s2可以是[]byte或字符串。) 增加长度至容量：s=s[:cap(s)]
-
+func InsertStringSlice(slice, insertion []string, index int) []string {
+    return append(slice[:index], append(insertion, slice[index:]...)...)
+}
 ```
 
