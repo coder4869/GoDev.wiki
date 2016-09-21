@@ -68,5 +68,7 @@ func InitWay() {
 func InsertStringSlice(slice, insertion []string, index int) []string {
     return append(slice[:index], append(insertion, slice[index:]...)...)
 }
+5.标准库sort包排序：
+    支持整型、浮点型、字符串类型的切片。功能有：排序、是否有序、查找。
 ```
 
