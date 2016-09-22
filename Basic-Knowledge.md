@@ -73,7 +73,7 @@ func RemoveStringSlice(slice []string, start, end int) []string {
 }
 5.标准库sort包排序：
     支持整型、浮点型、字符串类型的切片。功能有：排序、是否有序、查找。
-    sort.Strings(slice)区分大小写，sort.Sort(slice)可排序任何类型实现了sort.Interface接口中
-定义了的方法的字符串类型。
+    sort.Strings(slice)区分大小写，sort.Sort(slice)可排序任何实现了sort.Interface接口中
+定义了的方法的类型。
 ```
 
