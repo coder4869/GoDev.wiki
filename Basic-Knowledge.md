@@ -75,5 +75,6 @@ func RemoveStringSlice(slice []string, start, end int) []string {
     支持整型、浮点型、字符串类型的切片。功能有：排序、是否有序、查找。
     sort.Strings(slice)区分大小写，sort.Sort(slice)可排序任何实现了sort.Interface接口中
 定义了的方法的类型。sort.Search()使用二分搜索算法，时间复杂度为log2n。
+6.strings.EqualFold()不区分大小写
 ```
 
