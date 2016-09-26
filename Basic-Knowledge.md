@@ -78,3 +78,7 @@ func RemoveStringSlice(slice []string, start, end int) []string {
 6.strings.EqualFold()不区分大小写
 ```
 
+### 5.映射(map, 别名：散列映射、散列表、无序映射、字典、关联数组等)
+```
+    1.go中，map容量只受机器内存限制;
+```
