@@ -71,4 +71,14 @@ func RemoveStringSlice(slice []string, start, end int) []string {
 make(map[KeyType]ValueType, initialCapacity);          make(map[KeyType]ValueType) 
 map[KeyType]ValueType{key1:value1, ..., keyN:valueN};  map[KeyType]ValueType{}
     较大的map，指定合适的容量可以提高性能。
+    5.特殊示例：
+    type Point struct { x, y, z int}
+    func (point Point)String() string {
+        return fmt.Sprintf("(%d, %d, %d)", point.x, point.y, point.z)
+    }
+    triangle := make(map[*Point]String, 3)
+    triangle[&Point(1,2,3)]="A"; triangle[&Point(1,2,3)]="B"; triangle[&Point(1,2,3)]="C";
+    fmt.Println(triangle)
+
+
 ```
