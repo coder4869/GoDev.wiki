@@ -63,9 +63,9 @@ func RemoveStringSlice(slice []string, start, end int) []string {
 ```
     1.go中，map容量只受机器内存限制; 键支持==和!=操作; 切片、数组、结构体等不能作为键。
     2.操作：
-赋值：m[k]=v; 删元素：delete(m,k); 取值(k不存在,则v为0)：v:=m[k]; v,found=m[k]; 取长度：len(m)
+赋值：m[k]=v; 删值：delete(m,k); 取值(k不存在,则v为0)：v:=m[k]; v,found=m[k]; 取长度：len(m)
     3.同一map中，键必须为同一类型，值也是，但键和值的类型可以不一样。可以用接口(interface{})
-实现值类型不同目的，但值要满足接口定义，空接口可以使值为任意类型。此时，取值时要获取接口的实际类型。
+实现值类型不同目的，但值要满足接口定义，空接口可以使值为任意类型。取值时要获取接口的实际类型。
     4.创建(映射会自动增加内存以适配数据)：
 make(map[KeyType]ValueType, initialCapacity);          make(map[KeyType]ValueType) 
 map[KeyType]ValueType{key1:value1, ..., keyN:valueN};  map[KeyType]ValueType{}
